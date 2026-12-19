@@ -2,9 +2,9 @@
 
 A design concept by Digital Ninja Technologies, built on the Nigerian Design System (design.gov.ng).
 
-**This is not the official Oyo State Government website.** Every page carries a notice saying so, the site asks search engines not to index it, and its forms do not send anything.
+**This is not the official Oyo State Government website.** Every page carries a notice saying so, the site asks search engines not to index it, and its forms do not send anything. The one exception is the AI search on the homepage: it sends the question (and nothing else) to an AI model through Vercel AI Gateway, from `api/ask.js`.
 
-Plain static HTML: no build step. Open `index.html` or deploy the folder as is.
+Static HTML with one Vercel serverless function (`api/ask.js`) for the AI assistant. No build step.
 
 ## Photo credits
 

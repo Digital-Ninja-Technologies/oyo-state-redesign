@@ -17,11 +17,12 @@ a{color:#007345;text-underline-offset:3px}a:hover{color:#005C37}
 .chip:hover{background:#005C37}
 @media (max-width:900px){.g4,.g3{grid-template-columns:minmax(0,1fr)!important}.nav{display:none!important}.facts{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 </style>
+<script src="assets/ask.js" defer></script>
 <style>[data-lang-switch] button{all:unset;cursor:pointer;padding:4px 10px;font-size:13px;line-height:16px;font-weight:500;color:#FDFDFD}[data-lang-switch] button[aria-pressed="true"]{background:#FDFDFD;color:#002F1B}[data-lang-switch] button:focus-visible{outline:2px solid #FFD43B;outline-offset:-2px}</style>
 <script src="assets/i18n.js" defer></script>
 </head>
 <body>
-<div role="note" style="background:#FFF4CE;color:#3D2E00;border-bottom:1px solid #E8D48A;font:500 14px/20px Inter,system-ui,sans-serif;padding:10px 16px;text-align:center"><strong>Concept redesign</strong> by Digital Ninja Technologies. This is <strong>not</strong> the official Oyo State Government website, and its forms send nothing. For government services, visit <a href="https://oyostate.gov.ng" rel="nofollow" style="color:#3D2E00">oyostate.gov.ng</a>.</div>
+<div role="note" style="background:#FFF4CE;color:#3D2E00;border-bottom:1px solid #E8D48A;font:500 14px/20px Inter,system-ui,sans-serif;padding:10px 16px;text-align:center"><strong>Concept redesign</strong> by Digital Ninja Technologies. This is <strong>not</strong> the official Oyo State Government website. Its forms collect nothing, and the AI search sends only your question to an AI model. For government services, visit <a href="https://oyostate.gov.ng" rel="nofollow" style="color:#3D2E00">oyostate.gov.ng</a>.</div>
 <div style="width:100%;min-width:0">
 <div style="height:4px;display:flex"><span style="flex:1;background:#007345"></span><span style="flex:1;background:#FDFDFD"></span><span style="flex:1;background:#007345"></span></div>
 <div style="background:#002F1B;color:#FDFDFD">
@@ -54,17 +55,17 @@ a{color:#007345;text-underline-offset:3px}a:hover{color:#005C37}
 <p style="margin:0 0 12px;font-size:12px;line-height:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#007345" data-greet="hero">Ẹ kú ìrọ̀lẹ́ · Good evening</p>
 <h1 style="margin:0;font-size:48px;line-height:56px;font-weight:600;letter-spacing:-.02em">How can we help you today?</h1>
 <p style="margin:16px 0 0;max-width:560px;font-size:18px;line-height:28px;color:#5C5C5C">Your guide to Oyo State services, ministries, agencies and leaders. Search in English or Yorùbá.</p>
-<form onsubmit="return false" style="margin-top:32px;width:100%;max-width:720px;border:1px solid #7B7B7B;border-radius:8px;background:#FDFDFD;text-align:left;overflow:hidden">
+<form data-ask novalidate style="margin-top:32px;width:100%;max-width:720px;border:1px solid #7B7B7B;border-radius:8px;background:#FDFDFD;text-align:left;overflow:hidden">
 <div style="display:flex;gap:8px;padding:12px 12px 0">
 <button type="button" style="all:unset;cursor:pointer;font-size:12px;line-height:16px;font-weight:500;padding:6px 10px;border-radius:4px;background:#F5F5F5">Filter by ministry ▾</button>
 <button type="button" style="all:unset;cursor:pointer;font-size:12px;line-height:16px;font-weight:500;padding:6px 10px;border-radius:4px;background:#F5F5F5">Category ▾</button>
 </div>
 <label for="ask" style="position:absolute;left:-9999px">What do you need?</label>
 <div style="display:flex;align-items:center;gap:8px;padding:8px 12px 12px 16px">
-<input id="ask" placeholder="Ask anything, e.g. “How do I apply for a state scholarship?”" style="flex:1;min-width:0;border:0;height:48px;font:400 18px Inter,sans-serif;background:transparent"/>
+<input id="ask" name="q" maxlength="300" autocomplete="off" placeholder="Ask anything, e.g. “How do I apply for a state scholarship?”" style="flex:1;min-width:0;border:0;height:48px;font:400 18px Inter,sans-serif;background:transparent"/>
 <button aria-label="Search" style="all:unset;cursor:pointer;width:48px;height:48px;border-radius:4px;background:#007345;display:grid;place-items:center"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#FDFDFD" stroke-width="1.8" aria-hidden="true"><path d="M4 10h11M11 5.5L15.5 10 11 14.5"></path></svg></button>
 </div>
-<p style="margin:12px 0 0;font-size:13px;color:#7A5A00;background:#FFF4CE;padding:8px 12px;border-radius:4px">Demo form: this concept site does not collect or send any information.</p></form>
+<div data-ask-out aria-live="polite" hidden style="padding:16px;border-top:1px solid #EBEBEB;background:#F7FBF9"></div><p style="margin:0;font-size:13px;line-height:18px;color:#5C5C5C;background:#F5F5F5;padding:8px 12px">AI assistant: your question is sent to an AI model to find an answer from this site. Don't include personal details. Answers can be wrong, so check the linked page.</p><p style="margin:12px 0 0;font-size:13px;color:#7A5A00;background:#FFF4CE;padding:8px 12px;border-radius:4px">Demo form: this concept site does not collect or send any information.</p></form>
 <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:20px;max-width:820px">
 
 <a class="chip" href="#" style="display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:4px;background:#00452A;color:#FDFDFD;font-size:14px;font-weight:500;text-decoration:none">Apply for a state scholarship ↗</a>
