@@ -16,6 +16,8 @@ a{color:#007345;text-underline-offset:3px}a:hover{color:#005C37}
 .tile:hover{background:#F5F5F5}.tile:hover h3{text-decoration:underline}
 @media (max-width:900px){.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)!important}.nav{display:none!important}}
 </style>
+<style>[data-lang-switch] button{all:unset;cursor:pointer;padding:4px 10px;font-size:13px;line-height:16px;font-weight:500;color:#FDFDFD}[data-lang-switch] button[aria-pressed="true"]{background:#FDFDFD;color:#002F1B}[data-lang-switch] button:focus-visible{outline:2px solid #FFD43B;outline-offset:-2px}</style>
+<script src="assets/i18n.js" defer></script>
 </head>
 <body>
 <div role="note" style="background:#FFF4CE;color:#3D2E00;border-bottom:1px solid #E8D48A;font:500 14px/20px Inter,system-ui,sans-serif;padding:10px 16px;text-align:center"><strong>Concept redesign</strong> by Digital Ninja Technologies. This is <strong>not</strong> the official Oyo State Government website, and its forms send nothing. For government services, visit <a href="https://oyostate.gov.ng" rel="nofollow" style="color:#3D2E00">oyostate.gov.ng</a>.</div>
@@ -24,7 +26,7 @@ a{color:#007345;text-underline-offset:3px}a:hover{color:#005C37}
 <div style="background:#002F1B;color:#FDFDFD">
 <div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:40px;font-size:13px;line-height:16px;flex-wrap:wrap">
 <span style="font-size:12px;line-height:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase">Emergency? Call 112 — free from any phone</span>
-<nav aria-label="Quick links" style="display:flex;align-items:center;gap:20px;flex-wrap:wrap"><a href="about.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">About Oyo</a><a href="resources.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">Resources</a><a href="directory.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">Directory</a><a href="news.html" aria-current="page" style="color:#FDFDFD;text-decoration:underline;font-weight:600">News</a><a href="jobs.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">Jobs</a><a href="contact.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">Contact</a><button aria-label="Change language" style="all:unset;cursor:pointer;display:flex;align-items:center;gap:4px;padding:4px 8px;border:1px solid #3DA778;border-radius:4px;font-weight:500">English<svg width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8l5 5 5-5"></path></svg></button></nav>
+<nav aria-label="Quick links" style="display:flex;align-items:center;gap:20px;flex-wrap:wrap"><a href="about.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">About Oyo</a><a href="resources.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">Resources</a><a href="directory.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">Directory</a><a href="news.html" aria-current="page" style="color:#FDFDFD;text-decoration:underline;font-weight:600">News</a><a href="jobs.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">Jobs</a><a href="contact.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">Contact</a><div data-lang-switch role="group" aria-label="Language / Èdè" style="display:inline-flex;border:1px solid #3DA778;border-radius:4px;overflow:hidden"><button type="button" data-lang="en" lang="en" aria-pressed="true">English</button><button type="button" data-lang="yo" lang="yo" aria-pressed="false">Yorùbá</button></div></nav>
 </div>
 </div>
 <header style="background:#FDFDFD;border-bottom:1px solid #EBEBEB">
@@ -78,7 +80,7 @@ a{color:#007345;text-underline-offset:3px}a:hover{color:#005C37}
 <footer aria-label="Site footer" style="background:#002F1B;color:#FDFDFD">
 <div class="wrap" style="padding-top:72px;padding-bottom:32px">
 <div style="display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap">
-<div style="display:flex;flex-direction:column;gap:20px"><img src="assets/3a68a9b901d3e7cac0a4e53650af3a21.png" alt="Oyo State Government" style="display:block;height:56px;width:auto;align-self:flex-start"/><p style="margin:0;font-size:40px;line-height:48px;font-weight:600;letter-spacing:-.02em">Ọ̀yọ́, <span style="color:#6FBF98">ẹ kú ìrọ̀lẹ́</span></p></div>
+<div style="display:flex;flex-direction:column;gap:20px"><img src="assets/3a68a9b901d3e7cac0a4e53650af3a21.png" alt="Oyo State Government" style="display:block;height:56px;width:auto;align-self:flex-start"/><p style="margin:0;font-size:40px;line-height:48px;font-weight:600;letter-spacing:-.02em">Ọ̀yọ́, <span style="color:#6FBF98" data-greet="footer">ẹ kú ìrọ̀lẹ́</span></p></div>
 <span style="display:flex;gap:20px;font-size:14px"><a href="#" style="color:#FDFDFD">Facebook</a><a href="#" style="color:#FDFDFD">X</a><a href="#" style="color:#FDFDFD">Instagram</a><a href="#" style="color:#FDFDFD">YouTube</a></span>
 </div>
 <div class="g4" style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;margin-top:56px">
