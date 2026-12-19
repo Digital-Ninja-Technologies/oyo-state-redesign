@@ -19,6 +19,8 @@ a{color:#007345;text-underline-offset:3px}a:hover{color:#005C37}
 </style>
 <style>[data-lang-switch] button{all:unset;cursor:pointer;padding:4px 10px;font-size:13px;line-height:16px;font-weight:500;color:#FDFDFD}[data-lang-switch] button[aria-pressed="true"]{background:#FDFDFD;color:#002F1B}[data-lang-switch] button:focus-visible{outline:2px solid #FFD43B;outline-offset:-2px}</style>
 <script src="assets/i18n.js" defer></script>
+<link rel="stylesheet" href="assets/mobile.css">
+<script src="assets/menu.js" defer></script>
 </head>
 <body>
 <div role="note" style="background:#FFF4CE;color:#3D2E00;border-bottom:1px solid #E8D48A;font:500 14px/20px Inter,system-ui,sans-serif;padding:10px 16px;text-align:center"><strong>Concept redesign</strong> by Digital Ninja Technologies. This is <strong>not</strong> the official Oyo State Government website. Its forms collect nothing, and the AI search sends only your question to an AI model. For government services, visit <a href="https://oyostate.gov.ng" rel="nofollow" style="color:#3D2E00">oyostate.gov.ng</a>.</div>
@@ -27,10 +29,10 @@ a{color:#007345;text-underline-offset:3px}a:hover{color:#005C37}
 <div style="background:#002F1B;color:#FDFDFD">
 <div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:40px;font-size:13px;line-height:16px;flex-wrap:wrap">
 <span style="font-size:12px;line-height:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase">Emergency? Call 112 — free from any phone</span>
-<nav aria-label="Quick links" style="display:flex;align-items:center;gap:20px;flex-wrap:wrap"><a href="about.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">About Oyo</a><a href="resources.html" aria-current="page" style="color:#FDFDFD;text-decoration:underline;font-weight:600">Resources</a><a href="directory.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">Directory</a><a href="news.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">News</a><a href="jobs.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">Jobs</a><a href="contact.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">Contact</a><div data-lang-switch role="group" aria-label="Language / Èdè" style="display:inline-flex;border:1px solid #3DA778;border-radius:4px;overflow:hidden"><button type="button" data-lang="en" lang="en" aria-pressed="true">English</button><button type="button" data-lang="yo" lang="yo" aria-pressed="false">Yorùbá</button></div></nav>
+<nav data-quick aria-label="Quick links" style="display:flex;align-items:center;gap:20px;flex-wrap:wrap"><a href="about.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">About Oyo</a><a href="resources.html" aria-current="page" style="color:#FDFDFD;text-decoration:underline;font-weight:600">Resources</a><a href="directory.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">Directory</a><a href="news.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">News</a><a href="jobs.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">Jobs</a><a href="contact.html" style="color:#FDFDFD;text-decoration:none;font-weight:500">Contact</a><div data-lang-switch role="group" aria-label="Language / Èdè" style="display:inline-flex;border:1px solid #3DA778;border-radius:4px;overflow:hidden"><button type="button" data-lang="en" lang="en" aria-pressed="true">English</button><button type="button" data-lang="yo" lang="yo" aria-pressed="false">Yorùbá</button></div></nav>
 </div>
 </div>
-<header style="background:#FDFDFD;border-bottom:1px solid #EBEBEB">
+<header style="position:relative;background:#FDFDFD;border-bottom:1px solid #EBEBEB">
 <div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:72px">
 <a href="index.html" aria-label="Oyo State Government home" style="display:flex;align-items:center;text-decoration:none;flex:0 0 auto"><img src="assets/fd49a1796141c68fd37dc01eafa993c8.png" alt="Oyo State Government — The Pacesetter State" style="display:block;height:52px;width:auto"/></a>
 <nav aria-label="Main" class="nav" style="display:flex;gap:0">
@@ -43,10 +45,10 @@ a{color:#007345;text-underline-offset:3px}a:hover{color:#005C37}
 </nav>
 <div style="display:flex;align-items:center;gap:8px;flex:0 0 auto">
 <button aria-label="Search" style="all:unset;cursor:pointer;width:40px;height:40px;border-radius:4px;display:grid;place-items:center;background:#F5F5F5"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#171717" stroke-width="1.6" aria-hidden="true"><circle cx="9" cy="9" r="5"></circle><path d="M13 13l4 4"></path></svg></button>
-<a href="report-an-issue.html" style="display:inline-flex;align-items:center;height:40px;padding:0 14px;border-radius:4px;background:#D32F2F;color:#FDFDFD;font-size:14px;font-weight:600;text-decoration:none">Report an issue</a>
+<a href="report-an-issue.html" style="display:inline-flex;align-items:center;height:40px;padding:0 14px;border-radius:4px;background:#D32F2F;color:#FDFDFD;font-size:14px;font-weight:600;text-decoration:none">Report an issue</a><button type="button" class="menu-btn" aria-expanded="false" aria-controls="mobile-menu"><svg class="mm-open" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg><svg class="mm-close" style="display:none" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg><span class="mm-label">Menu</span><span class="mm-sr" style="position:absolute;left:-9999px">Menu</span></button>
 </div>
 </div>
-</header>
+<div id="mobile-menu" hidden><nav aria-label="Mobile menu"><p class="mm-group">Main sections</p><a class="mm-link" href="index.html">Home</a><a class="mm-link" href="government.html">Government</a><a class="mm-link" href="services.html">Ọ̀yọ́ mi</a><a class="mm-link" href="procurement.html">Procurement</a><a class="mm-link" href="invest.html">Invest in Oyo</a><a class="mm-link" href="visit.html">Visit Oyo</a><a class="mm-link" href="bills-and-laws.html">Bills and laws</a><p class="mm-group">More from Oyo State</p><a class="mm-link" href="about.html">About Oyo</a><a class="mm-link" href="resources.html" aria-current="page">Resources</a><a class="mm-link" href="directory.html">Directory</a><a class="mm-link" href="news.html">News</a><a class="mm-link" href="jobs.html">Jobs</a><a class="mm-link" href="contact.html">Contact</a><a class="mm-report" href="report-an-issue.html">Report an issue</a></nav></div></header>
 <main>
 <section style="background:#FAFAFA;border-bottom:1px solid #EBEBEB">
 <div class="wrap" style="padding-top:24px;padding-bottom:56px">

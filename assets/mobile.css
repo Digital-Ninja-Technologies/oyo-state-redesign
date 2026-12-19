@@ -1,0 +1,46 @@
+/* Mobile and tablet layout for the Oyo State concept site. Inline styles come from the canvas, so rules here use !important. */
+img,video{max-width:100%}
+.menu-btn{display:none}
+#mobile-menu[hidden]{display:none!important}
+
+@media (max-width:1100px){
+  .nav{display:none!important}
+  .menu-btn{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex!important;align-items:center;gap:8px;height:40px;padding:0 12px;border-radius:4px;border:1px solid #D1D1D1;font-size:15px;font-weight:600;color:#171717}
+  .menu-btn:focus-visible{outline:3px solid #FFD43B;outline-offset:2px}
+  header .wrap > div:last-child a[href="report-an-issue.html"]{display:none!important}
+  #mobile-menu{position:absolute;left:0;right:0;top:100%;background:#FDFDFD;border-top:1px solid #EBEBEB;box-shadow:0 12px 24px rgba(0,0,0,.12);max-height:calc(100vh - 120px);overflow-y:auto;-webkit-overflow-scrolling:touch}
+  #mobile-menu nav{display:block;padding:8px 20px 24px}
+  #mobile-menu .mm-group{margin:0;padding:12px 0 4px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#5C5C5C}
+  #mobile-menu a.mm-link{display:flex;align-items:center;justify-content:space-between;min-height:48px;border-bottom:1px solid #EBEBEB;font-size:17px;font-weight:600;color:#171717;text-decoration:none}
+  #mobile-menu a.mm-link[aria-current="page"]{color:#007345}
+  #mobile-menu a.mm-link::after{content:"›";font-size:22px;color:#7B7B7B}
+  #mobile-menu a.mm-report{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:20px;border-radius:4px;background:#B42318;color:#FDFDFD;font-size:16px;font-weight:600;text-decoration:none}
+  header{position:sticky}
+  [style*="repeat(5,minmax(0,1fr))"],[style*="repeat(4,minmax(0,1fr))"]{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+
+@media (max-width:900px){
+  .wrap{padding-left:20px!important;padding-right:20px!important}
+  nav[data-quick] > a{display:none!important}
+  [style*="grid-template-columns"]{grid-template-columns:minmax(0,1fr)!important}
+  [style*="repeat(5,minmax(0,1fr))"],[style*="repeat(4,minmax(0,1fr))"],[style*="repeat(3,minmax(0,1fr))"],[style*="repeat(2,minmax(0,1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  [style*="grid-column:span"]{grid-column:auto!important}
+  table{display:block;width:100%!important;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  [style*="position:sticky"]:not(header){position:static!important}
+  h1{font-size:40px!important;line-height:48px!important}
+}
+
+@media (max-width:600px){
+  [style*="repeat(4,minmax(0,1fr))"],[style*="repeat(3,minmax(0,1fr))"],[style*="repeat(2,minmax(0,1fr))"]{grid-template-columns:minmax(0,1fr)!important}
+  footer [style*="grid-template-columns"],[style*="repeat(5,minmax(0,1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  h1{font-size:32px!important;line-height:40px!important;letter-spacing:-.01em!important}
+  h2{font-size:26px!important;line-height:32px!important}
+  section{padding-top:40px!important;padding-bottom:40px!important}
+  section[style*="padding:0"]{padding-top:0!important;padding-bottom:0!important}
+  [style*="display:flex"][style*="gap"]:not(header *):not([data-lang-switch]):not([style*="flex-direction:column"]){flex-wrap:wrap}
+  [style*="white-space:nowrap"]{white-space:normal!important}
+  header img{height:40px!important}
+  .menu-btn .mm-label{display:none}
+  form[data-ask] input{font-size:16px!important}
+  [style*="font-size:36px"],[style*="font-size:40px"],[style*="font-size:44px"],[style*="font-size:48px"]{font-size:28px!important;line-height:36px!important}
+}
