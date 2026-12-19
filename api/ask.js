@@ -3,6 +3,7 @@ const INDEX = require('./site-index.json');
 
 const MODEL = 'google/gemini-2.5-flash';
 const GATEWAY = 'https://ai-gateway.vercel.sh/v1/chat/completions';
+const GEMINI_URL = 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions';
 const MAX_Q = 300;
 const PER_MINUTE = 8;
 const hits = new Map(); // per-instance rate limit: ip -> [timestamps]
@@ -61,18 +62,22 @@ module.exports = async (req, res) => {
   const lang = body && body.lang === 'yo' ? 'yo' : 'en';
   if (q.length < 2) return res.status(400).json({ error: 'empty' });
 
-  const token = req.headers['x-vercel-oidc-token'] || process.env.VERCEL_OIDC_TOKEN || process.env.AI_GATEWAY_API_KEY;
+  // Use a Google Gemini key if one is set (free tier available); otherwise Vercel AI Gateway.
+  const gemini = process.env.GEMINI_API_KEY;
+  const token = gemini || req.headers['x-vercel-oidc-token'] || process.env.VERCEL_OIDC_TOKEN || process.env.AI_GATEWAY_API_KEY;
   if (!token) return res.status(503).json({ error: 'unavailable' });
+  const endpoint = gemini ? GEMINI_URL : GATEWAY;
+  const model = gemini ? 'gemini-2.5-flash' : MODEL;
 
   try {
-    const r = await fetch(GATEWAY, {
+    const r = await fetch(endpoint, {
       method: 'POST',
       headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        model: MODEL,
+        model,
         temperature: 0.2,
         max_tokens: 1200,
-        reasoning: { effort: 'low' },
+        reasoning_effort: 'low',
         response_format: { type: 'json_object' },
         messages: [
           { role: 'system', content: SYSTEM },
